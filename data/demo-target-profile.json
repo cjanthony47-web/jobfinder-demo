@@ -1,0 +1,9 @@
+{
+  "profile_id": "demo-ai-operator-profile",
+  "display_name": "Demo AI/operator candidate",
+  "status": "sanitized_demo_data",
+  "role_lanes": ["AI Solutions", "Forward-Deployed AI", "Workflow Automation", "AI Product Operations"],
+  "strengths": ["operations judgment", "customer-facing implementation", "workflow design", "AI-assisted product thinking"],
+  "constraints": ["human review required", "no automated applications", "no employer outreach automation"],
+  "disclaimer": "Demo profile only. Not a real user account and not private personal data."
+}

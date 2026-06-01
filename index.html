@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JobFinder Demo — Human-in-the-loop AI job discovery</title>
+    <meta name="description" content="Local sanitized JobFinder demo using static fixture data only." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" id="top">
+        <div>
+          <p class="eyebrow">JobFinder · sanitized local demo</p>
+          <h1>Human-in-the-loop AI job discovery for AI/operator roles</h1>
+          <p class="lede">A public-safe standalone demo candidate that turns sanitized fixture data into a ranked queue, role detail, packet preview, approval summary, and external-action lock.</p>
+          <div class="action-row" aria-label="Demo navigation">
+            <a class="button primary" href="#canonical-role">View Demo Scenario</a>
+            <a class="button" href="#packet-preview">Review Packet Preview</a>
+            <a class="button" href="#approval-gate">Inspect Approval Gate</a>
+            <a class="button" href="#source-summary">See Source Summary</a>
+          </div>
+        </div>
+        <aside class="status-card" aria-label="Demo status">
+          <span>Mode</span>
+          <strong>Sanitized fixture data only</strong>
+          <small>No live accounts · no live source refresh · no payment · no auth · no database · no applications/outreach</small>
+        </aside>
+      </section>
+
+      <section class="boundary-strip" aria-label="Safety boundary">
+        <strong>External action lock:</strong>
+        local demo only · not production SaaS · not connected to live accounts · no application submitted · no outreach sent · no auto-apply
+      </section>
+
+      <section id="demo-root" class="demo-grid" aria-live="polite">
+        <article class="card"><p class="eyebrow">Loading</p><h2>Loading sanitized fixtures…</h2></article>
+      </section>
+
+      <section id="claims" class="claims-grid">
+        <article class="card positive">
+          <p class="eyebrow">Public-safe claims</p>
+          <h2>What this demo shows</h2>
+          <ul>
+            <li>Static sanitized fixture data rendered into a portfolio-readable app flow.</li>
+            <li>Target profile summary, ranked queue, canonical role detail, packet preview, and approval queue summary.</li>
+            <li>Human-in-the-loop boundaries and blocked external action.</li>
+          </ul>
+        </article>
+        <article class="card blocked">
+          <p class="eyebrow">Blocked claims</p>
+          <h2>What this demo does not claim</h2>
+          <ul>
+            <li>No production SaaS, customer-ready, app-store, or autonomy readiness.</li>
+            <li>No GitHub push, deployment, auth, database, or payment setup.</li>
+            <li>No live source calls, applications, outreach, employer contact, or auto-apply.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

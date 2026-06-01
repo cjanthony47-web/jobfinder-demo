@@ -1,0 +1,2 @@
+/* Compatibility stylesheet for original scaffold path. The JOBFINDER048 app uses ../styles.css. */
+@import url('../styles.css');

@@ -1,0 +1,43 @@
+{
+  "status": "sanitized_demo_ranked_queue",
+  "generated_from": "static_demo_fixture",
+  "live_refresh_enabled": false,
+  "items": [
+    {
+      "rank": 1,
+      "company": "Aircall",
+      "title": "Forward Deployed Engineer - AI Solutions Engineering",
+      "location": "New York Office",
+      "source": "Public job-post context / approved read-only demo reference",
+      "score": 87,
+      "match_classification": "strong_match",
+      "target_lane": "AI Solutions / Forward-Deployed AI / Workflow Automation",
+      "fit_summary": "Strong demo scenario for explaining AI solutions, workflow implementation, and human-in-the-loop review.",
+      "external_action_state": "locked_no_application_no_outreach"
+    },
+    {
+      "rank": 2,
+      "company": "Example Robotics Co.",
+      "title": "AI Workflow Solutions Associate",
+      "location": "Remote / US",
+      "source": "Fictional demo fixture",
+      "score": 81,
+      "match_classification": "possible_match",
+      "target_lane": "Workflow Automation",
+      "fit_summary": "Useful fictional comparison role for demo queue behavior.",
+      "external_action_state": "locked_no_application_no_outreach"
+    },
+    {
+      "rank": 3,
+      "company": "Example Cloud Tools",
+      "title": "AI Product Operations Specialist",
+      "location": "Hybrid",
+      "source": "Fictional demo fixture",
+      "score": 76,
+      "match_classification": "needs_more_information",
+      "target_lane": "AI Product Operations",
+      "fit_summary": "Shows how missing information is surfaced before local review can continue.",
+      "external_action_state": "locked_no_application_no_outreach"
+    }
+  ]
+}

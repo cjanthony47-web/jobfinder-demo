@@ -1,0 +1,11 @@
+{
+  "status": "static_demo_summary_only",
+  "live_source_refresh_enabled": false,
+  "sources": [
+    { "name": "Greenhouse / Realtor.com", "mode": "approved_read_only_reference", "included_in_public_demo": false },
+    { "name": "Lever / Aircall", "mode": "approved_read_only_reference", "included_in_public_demo": "canonical_public_safe_scenario_only" },
+    { "name": "Ashby / Baseten", "mode": "approved_read_only_reference", "included_in_public_demo": false },
+    { "name": "Workable / V2 Digital jobs.md", "mode": "approved_read_only_reference", "included_in_public_demo": false }
+  ],
+  "disclaimer": "This demo scaffold does not fetch live data. It uses static sanitized fixtures only."
+}

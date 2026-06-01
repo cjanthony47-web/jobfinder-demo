@@ -1,0 +1,15 @@
+{
+  "status": "sanitized_demo_approval_queue",
+  "external_actions_enabled": false,
+  "items": [
+    {
+      "company": "Aircall",
+      "title": "Forward Deployed Engineer - AI Solutions Engineering",
+      "local_decision": "ready_for_local_review",
+      "packet_completeness_percent": 82,
+      "next_step": "Review packet locally. Any real-world action would require separate exact approval.",
+      "application_submitted": false,
+      "outreach_sent": false
+    }
+  ]
+}

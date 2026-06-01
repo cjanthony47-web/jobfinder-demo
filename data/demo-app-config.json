@@ -1,0 +1,9 @@
+{
+  "demo_mode": true,
+  "use_live_sources": false,
+  "enable_auth": false,
+  "enable_billing": false,
+  "enable_database": false,
+  "enable_external_actions": false,
+  "status_label": "Local sanitized demo scaffold only"
+}

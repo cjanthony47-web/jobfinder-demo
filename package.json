@@ -1,0 +1,11 @@
+{
+  "name": "jobfinder-demo",
+  "private": true,
+  "version": "0.0.0-local-demo",
+  "type": "module",
+  "description": "Local-only sanitized JobFinder portfolio demo. No publishing, deployment, or live product claim.",
+  "scripts": {
+    "start": "python3 -m http.server 4177",
+    "check": "node src/demo-check.mjs"
+  }
+}
